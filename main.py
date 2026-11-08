@@ -1,3 +1,4 @@
+from inventory import inventory, view_inventory
 def show_menu():
     print("\n===== SPORTS APPAREL STORE =====")
     print("1. View Inventory")
@@ -18,7 +19,7 @@ def main():
         if choice == "8":
             print("Thank you for using Sports Apparel Store Manager!")
         elif choice == "1":
-            print("Coming soon")
+            view_inventory()
         elif choice == "2":
             print("Coming soon")
         elif choice == "3":
