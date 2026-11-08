@@ -1,4 +1,4 @@
-from inventory import inventory, view_inventory
+from inventory import inventory, view_inventory, add_or_update_product
 def show_menu():
     print("\n===== SPORTS APPAREL STORE =====")
     print("1. View Inventory")
@@ -21,7 +21,7 @@ def main():
         elif choice == "1":
             view_inventory()
         elif choice == "2":
-            print("Coming soon")
+            add_or_update_product()
         elif choice == "3":
             print("Coming soon")
         elif choice == "4":

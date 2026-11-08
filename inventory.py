@@ -13,3 +13,30 @@ def view_inventory():
         print("Quantity:", inventory[item]["qty"])
         print("Reorder Level:", inventory[item]["reorder"])
         print("------------------------")
+
+def add_or_update_product():
+    item = input("Enter product name: ")
+    if item == "":
+        print("Product name cannot be empty.")
+        return
+    price = input("Enter product price: ")
+    if not price.replace(".", "", 1).isdigit() or price.count(".") > 1:
+        print("Invalid price. Please enter a number.")
+        return
+    if float(price) <= 0:
+        print("Price must be greater than zero.")
+        return
+    qty = input("Enter product quantity: ")
+    if not qty.isdigit():
+        print("Invalid quantity. Please enter a whole number.")
+        return
+    reorder = input("Enter reorder level: ")
+    if not reorder.isdigit():
+        print("Invalid reorder level. Please enter a whole number.")
+        return
+    inventory[item] = {
+        "price": float(price),
+        "qty": int(qty),
+        "reorder": int(reorder)
+    }
+    print(item, "has been added or updated successfully.")
