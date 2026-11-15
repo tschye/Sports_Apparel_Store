@@ -1,28 +1,37 @@
 # Sports Apparel Store
 
 ## Business Problem
-A small restaurant tracks staff hours and tips on paper. This app keeps
-those records in one place so the manager can see who worked and what
-they earned.
+A small sports apparel store sells products such as hoodies, shirts, shorts, and hats. The store needs a simple way to track inventory and customer purchases. Without a system, it can be difficult to know how much stock is available and which products are selling.
 
 ## Business Question
-How many staff do we need on each day of the week?
+How much inventory should the store keep for each product to avoid running out of popular items while not ordering too much extra stock?
 
 ## How to Run
-1. Open the project folder in VS Code
-2. Run `main.py`
-3. Choose an option from the menu
+1. Open the Sports Apparel Store project folder in VS Code.
+2. Make sure the CSV files are in the same folder as the Python files.
+3. Run `main.py`.
+4. Choose an option from the menu.
+5. Choose Save and Exit when finished to save inventory and sales.
 
 ## Menu Options
-1. View staff
-2. Add or update an employee
-3. Record a shift
-4. Save and exit
+1. View Inventory
+2. Add or Update Product
+3. Restock Product
+4. Record a Sale
+5. Show Low-Stock Alerts
+6. View Sales Report
+7. Run 30-Day Simulation
+8. Save and Exit
 
 ## Files
-- `main.py` - runs the menu
-- `employees.csv` - employee data
-- `shifts.csv` - shifts that have been recorded
+- `main.py` - Runs the main menu and connects the program features.
+- `inventory.py` - Loads, saves, displays, and updates product inventory.
+- `sales.py` - Records customer sales and loads and saves sales transactions.
+- `reports.py` - Will contain sales reports.
+- `simulation.py` - Will contain the 30-day inventory simulation.
+- `inventory.csv` - Stores product inventory information.
+- `sales.csv` - Stores customer sales transactions.
+
 
 ## Author
 Tobin Schye
