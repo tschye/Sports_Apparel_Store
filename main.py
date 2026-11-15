@@ -1,4 +1,5 @@
 from inventory import load_inventory, save_inventory, view_inventory, add_or_update_product
+from sales import load_sales, save_sales, record_sale
 def show_menu():
     print("\n===== SPORTS APPAREL STORE =====")
     print("1. View Inventory")
@@ -12,13 +13,14 @@ def show_menu():
 
 def main():
     inventory = load_inventory()
+    sales = load_sales()
     choice = ""
-
     while choice != "8":
         show_menu()
         choice = input("Choose an option: ")
         if choice == "8":
             save_inventory(inventory)
+            save_sales(sales)
             print("Inventory saved successfully.")
             print("Thank you for using Sports Apparel Store Manager!")
         elif choice == "1":
@@ -28,7 +30,7 @@ def main():
         elif choice == "3":
             print("Coming soon")
         elif choice == "4":
-            print("Coming soon")
+            record_sale(inventory, sales)
         elif choice == "5":
             print("Coming soon")
         elif choice == "6":
