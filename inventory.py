@@ -1,11 +1,30 @@
-inventory = {
-    "Griz Hoodie": {"price": 45.00, "qty": 15, "reorder": 5},
-    "Athletic Shirt": {"price": 25.00, "qty": 20, "reorder": 8},
-    "Sports Shorts": {"price": 30.00, "qty": 12, "reorder": 4},
-    "Baseball Hat": {"price": 22.00, "qty": 10, "reorder": 3}
-}
+import csv
+def load_inventory():
+    inventory = {}
+    with open("inventory.csv", "r") as file:
+        reader = csv.DictReader(file)
+        for row in reader:
+            item = row["item"]
+            inventory[item] = {
+                "price": float(row["price"]),
+                "qty": int(row["qty"]),
+                "reorder": int(row["reorder"])
+            }
+    return inventory
 
-def view_inventory():
+def save_inventory(inventory):
+    with open("inventory.csv", "w", newline="") as file:
+        writer = csv.writer(file)
+        writer.writerow(["item", "price", "qty", "reorder"])
+        for item in inventory:
+            writer.writerow([
+                item,
+                inventory[item]["price"],
+                inventory[item]["qty"],
+                inventory[item]["reorder"]
+            ])
+
+def view_inventory(inventory):
     print("\n===== CURRENT INVENTORY =====")
     for item in inventory:
         print("Product:", item)
@@ -14,7 +33,7 @@ def view_inventory():
         print("Reorder Level:", inventory[item]["reorder"])
         print("------------------------")
 
-def add_or_update_product():
+def add_or_update_product(inventory):
     item = input("Enter product name: ")
     if item == "":
         print("Product name cannot be empty.")
