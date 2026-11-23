@@ -1,6 +1,7 @@
-from inventory import load_inventory, save_inventory, view_inventory, add_or_update_product
-from sales import load_sales, save_sales, record_sale
-from reports import show_sales_report, show_sales_charts
+import inventory
+import sales
+import reports
+
 def show_menu():
     print("\n===== SPORTS APPAREL STORE =====")
     print("1. View Inventory")
@@ -9,35 +10,37 @@ def show_menu():
     print("4. Record a Sale")
     print("5. Show Low-Stock Alerts")
     print("6. View Sales Report")
-    print("7. Run 30-Day Simulation")
+    print("7. View Sales Charts")
     print("8. Save and Exit")
 
 def main():
-    inventory = load_inventory()
-    sales = load_sales()
+    inventory_data = inventory.load_inventory()
+    sales_data = sales.load_sales()
+
     choice = ""
     while choice != "8":
         show_menu()
         choice = input("Choose an option: ")
-        if choice == "8":
-            save_inventory(inventory)
-            save_sales(sales)
-            print("Inventory saved successfully.")
-            print("Thank you for using Sports Apparel Store Manager!")
-        elif choice == "1":
-            view_inventory(inventory)
+        if choice == "1":
+            inventory.view_inventory(inventory_data)
         elif choice == "2":
-            add_or_update_product(inventory)
+            inventory.add_or_update_product(inventory_data)
         elif choice == "3":
             print("Coming soon")
         elif choice == "4":
-            record_sale(inventory, sales)
+            sales.record_sale(inventory_data, sales_data)
         elif choice == "5":
             print("Coming soon")
         elif choice == "6":
-            show_sales_report(sales)
+            reports.show_sales_report(sales_data)
         elif choice == "7":
-            show_sales_charts(sales)
+            reports.show_sales_charts(sales_data)
+        elif choice == "8":
+            inventory.save_inventory(inventory_data)
+            sales.save_sales(sales_data)
+            print("Inventory and sales saved successfully.")
+            print("Thank you for using Sports Apparel Store Manager!")
         else:
             print("Invalid choice. Please select an option from 1 to 8.")
 main()
+
