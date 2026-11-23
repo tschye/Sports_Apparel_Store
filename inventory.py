@@ -8,8 +8,7 @@ def load_inventory():
             inventory[item] = {
                 "price": float(row["price"]),
                 "qty": int(row["qty"]),
-                "reorder": int(row["reorder"])
-            }
+                "reorder": int(row["reorder"])}
     return inventory
 
 def save_inventory(inventory):
@@ -21,8 +20,7 @@ def save_inventory(inventory):
                 item,
                 inventory[item]["price"],
                 inventory[item]["qty"],
-                inventory[item]["reorder"]
-            ])
+                inventory[item]["reorder"]])
 
 def view_inventory(inventory):
     print("\n===== CURRENT INVENTORY =====")
@@ -56,6 +54,5 @@ def add_or_update_product(inventory):
     inventory[item] = {
         "price": float(price),
         "qty": int(qty),
-        "reorder": int(reorder)
-    }
+        "reorder": int(reorder)}
     print(item, "has been added or updated successfully.")

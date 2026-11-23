@@ -9,8 +9,7 @@ def load_sales():
                 "date": row["date"],
                 "item": row["item"],
                 "qty": int(row["qty"]),
-                "total": float(row["total"])
-            }
+                "total": float(row["total"])}
             sales.append(sale)
     return sales
 
@@ -23,8 +22,7 @@ def save_sales(sales):
                 sale["date"],
                 sale["item"],
                 sale["qty"],
-                sale["total"]
-            ])
+                sale["total"]])
 
 def record_sale(inventory, sales):
     print("\n===== RECORD A SALE =====")
@@ -52,8 +50,7 @@ def record_sale(inventory, sales):
         "date": date,
         "item": item,
         "qty": int(qty),
-        "total": total
-    }
+        "total": total}
     sales.append(sale)
 
     print("\nSale recorded successfully!")
