@@ -32,6 +32,12 @@ How much inventory should the store keep for each product to avoid running out o
 - `inventory.csv` - Stores product inventory information.
 - `sales.csv` - Stores customer sales transactions.
 
+## Charts
+![Units sold by product](units_sold_by_product.png)
+This chart shows which products sell the most, helping the store decide which products need more inventory.
+
+![Revenue by day](revenue_by_day.png)
+This chart shows how much revenue the store makes each day, helping identify sales trends.
 
 ## Author
 Tobin Schye

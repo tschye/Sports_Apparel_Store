@@ -1,6 +1,6 @@
 from inventory import load_inventory, save_inventory, view_inventory, add_or_update_product
 from sales import load_sales, save_sales, record_sale
-from reports import show_sales_report
+from reports import show_sales_report, show_sales_charts
 def show_menu():
     print("\n===== SPORTS APPAREL STORE =====")
     print("1. View Inventory")
@@ -37,7 +37,7 @@ def main():
         elif choice == "6":
             show_sales_report(sales)
         elif choice == "7":
-            print("Coming soon")
+            show_sales_charts(sales)
         else:
             print("Invalid choice. Please select an option from 1 to 8.")
 main()
