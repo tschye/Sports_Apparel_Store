@@ -20,17 +20,20 @@ How much inventory should the store keep for each product to avoid running out o
 4. Record a Sale
 5. Show Low-Stock Alerts
 6. View Sales Report
-7. Run 30-Day Simulation
-8. Save and Exit
+7. View Sales Charts
+8. Run Inventory Simulation
+9. Save and Exit
 
 ## Files
 - `main.py` - Runs the main menu and connects the program features.
 - `inventory.py` - Loads, saves, displays, and updates product inventory.
 - `sales.py` - Records customer sales and loads and saves sales transactions.
-- `reports.py` - Will contain sales reports.
-- `simulation.py` - Will contain the 30-day inventory simulation.
+- `reports.py` - Contains sales reports and charts.
+- `simulation.py` - Simulates inventory demand and compares reorder levels.
 - `inventory.csv` - Stores product inventory information.
 - `sales.csv` - Stores customer sales transactions.
+- `simulation_results.png`
+- `README.md`
 
 ## Charts
 ![Units sold by product](units_sold_by_product.png)
@@ -38,6 +41,21 @@ This chart shows which products sell the most, helping the store decide which pr
 
 ![Revenue by day](revenue_by_day.png)
 This chart shows how much revenue the store makes each day, helping identify sales trends.
+
+
+## Simulation
+
+**Business Question:** How much inventory should the store keep to avoid running out of popular products?
+
+**How it works:** The simulation randomly generates customer demand between 0 and 5 units per day. It tests reorder levels of 5, 10, 15, 20, and 25 units. Each option is simulated 1,000 times over a 30-day month. The simulation measures the average number of days the store runs out of stock.
+
+![Simulation Results](simulation_results.png)
+
+**Recommendation:** Use a reorder level of 25 units. The simulation showed an average of 1.6 out-of-stock days per month, which meets the goal of fewer than 2 days.
+
+**Trade-off:** Keeping more inventory helps prevent products from selling out, but it also means the store has more money tied up in products that have not sold yet.
+
+**Assumption:** The simulation assumes customers buy between 0 and 5 units every day and that the store can restock immediately when inventory reaches zero. Real customer demand and restocking times may be different.
 
 ## Author
 Tobin Schye

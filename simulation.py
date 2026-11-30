@@ -50,3 +50,11 @@ def run_simulation():
         print("\nNone of the reorder levels met the goal.")
     else:
         print("\nRecommendation: Use a reorder level of", recommended, "units.")
+    plt.figure()
+    plt.bar(options, results)
+    plt.title("Average Out-of-Stock Days by Reorder Level")
+    plt.xlabel("Reorder Level (Units)")
+    plt.ylabel("Average Out-of-Stock Days")
+    plt.savefig("simulation_results.png")
+    plt.show()
+
