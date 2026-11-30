@@ -12,14 +12,15 @@ def show_menu():
     print("5. Show Low-Stock Alerts")
     print("6. View Sales Report")
     print("7. View Sales Charts")
-    print("8. Save and Exit")
+    print("8. Run Inventory Simulation")
+    print("9. Save and Exit")
 
 def main():
     inventory_data = inventory.load_inventory()
     sales_data = sales.load_sales()
 
     choice = ""
-    while choice != "8":
+    while choice != "9":
         show_menu()
         choice = input("Choose an option: ")
         if choice == "1":
@@ -37,10 +38,10 @@ def main():
         elif choice == "7":
             reports.show_sales_charts(sales_data)
         elif choice == "8":
+            simulation.run_simulation()
+        elif choice == "9":
             inventory.save_inventory(inventory_data)
             sales.save_sales(sales_data)
             print("Inventory and sales saved successfully.")
             print("Thank you for using Sports Apparel Store Manager!")
-        else:
-            print("Invalid choice. Please select an option from 1 to 8.")
 main()

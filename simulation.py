@@ -23,3 +23,30 @@ def simulate_month(reorder_level):
             inventory = reorder_level
 
     return out_of_stock_days
+
+def average_out_of_stock_days(reorder_level, trials):
+    total = 0
+
+    for trial in range(trials):
+        total = total + simulate_month(reorder_level)
+
+    return total / trials
+
+def run_simulation():
+    options = [5, 10, 15, 20, 25]
+    results = []
+    print("\nSimulating", TRIALS, "months for each reorder level...")
+    print("Reorder Level    Average Out-of-Stock Days")
+
+    for level in options:
+        average = average_out_of_stock_days(level, TRIALS)
+        results.append(average)
+        print(level, "              ", round(average, 2))
+    recommended = 0
+    for i in range(len(options)):
+        if results[i] < 2 and recommended == 0:
+            recommended = options[i]
+    if recommended == 0:
+        print("\nNone of the reorder levels met the goal.")
+    else:
+        print("\nRecommendation: Use a reorder level of", recommended, "units.")
