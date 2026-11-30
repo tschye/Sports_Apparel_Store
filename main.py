@@ -1,6 +1,7 @@
 import inventory
 import sales
 import reports
+import simulation
 
 def show_menu():
     print("\n===== SPORTS APPAREL STORE =====")
@@ -43,4 +44,3 @@ def main():
         else:
             print("Invalid choice. Please select an option from 1 to 8.")
 main()
-
