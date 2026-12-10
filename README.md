@@ -42,6 +42,8 @@ This chart shows which products sell the most, helping the store decide which pr
 ![Revenue by day](revenue_by_day.png)
 This chart shows how much revenue the store makes each day, helping identify sales trends.
 
+![Inventory Simulation](simulation_results.png)
+This chart shows the average days out of stock by reorder level.
 
 ## Simulation
 

@@ -53,8 +53,12 @@ def record_sale(inventory, sales):
         "total": total}
     sales.append(sale)
 
-    print("\nSale recorded successfully!")
-    print("Product:", item)
-    print("Quantity sold:", qty)
-    print("Total: $", total)
-    print("Remaining inventory:", inventory[item]["qty"])
+    print("\n========================================")
+    print("         SALE RECORDED SUCCESSFULLY!")
+    print("========================================")
+    print("Product:             ", item)
+    print("Quantity Sold:       ", qty)
+    print("Total:               $", format(total, ".2f"))
+    print("Remaining Inventory: ", inventory[item]["qty"])
+    print("========================================")
+

@@ -4,16 +4,22 @@ import reports
 import simulation
 
 def show_menu():
-    print("\n===== SPORTS APPAREL STORE =====")
-    print("1. View Inventory")
-    print("2. Add or Update Product")
-    print("3. Restock Product")
-    print("4. Record a Sale")
-    print("5. Show Low-Stock Alerts")
-    print("6. View Sales Report")
-    print("7. View Sales Charts")
-    print("8. Run Inventory Simulation")
-    print("9. Save and Exit")
+    print("\n========================================")
+    print("         SPORTS APPAREL STORE")
+    print("       Inventory & Sales Manager")
+    print("========================================")
+    print("               MAIN MENU")
+    print("----------------------------------------")
+    print("  1. View Inventory")
+    print("  2. Add or Update Product")
+    print("  3. Restock Product")
+    print("  4. Record a Sale")
+    print("  5. Show Low-Stock Alerts")
+    print("  6. View Sales Report")
+    print("  7. View Sales Charts")
+    print("  8. Run Inventory Simulation")
+    print("  9. Save and Exit")
+    print("========================================")
 
 def main():
     inventory_data = inventory.load_inventory()
@@ -28,11 +34,11 @@ def main():
         elif choice == "2":
             inventory.add_or_update_product(inventory_data)
         elif choice == "3":
-            print("Coming soon")
+            inventory.restock_product(inventory_data)
         elif choice == "4":
             sales.record_sale(inventory_data, sales_data)
         elif choice == "5":
-            print("Coming soon")
+            inventory.show_low_stock_alerts(inventory_data)
         elif choice == "6":
             reports.show_sales_report(sales_data)
         elif choice == "7":

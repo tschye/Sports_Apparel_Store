@@ -1,5 +1,6 @@
 item,price,qty,reorder
-Griz Hoodie,45.0,13,5
-T-Shirt,25.0,20,8
-Shorts,30.0,12,4
-Hat,22.0,10,3
+Griz Hoodie,45.0,38,25
+T-Shirt,25.0,31,25
+Shorts,30.0,26,20
+Hat,22.0,19,15
+Overalls,48.0,29,25
