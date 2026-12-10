@@ -49,7 +49,7 @@ This chart shows the average days out of stock by reorder level.
 
 **Business Question:** How much inventory should the store keep to avoid running out of popular products?
 
-**How it works:** The simulation randomly generates customer demand between 0 and 5 units per day. It tests reorder levels of 5, 10, 15, 20, and 25 units. Each option is simulated 1,000 times over a 30-day month. The simulation measures the average number of days the store runs out of stock.
+**How it works:** The simulation randomly generates customer demand between 0 and 5 units per day. It tests reorder levels of 5, 10, 15, 20, and 25 units. Each option is simulated 1,000 times over a 30-day month. The simulation measures the average number of days the store runs out of stock.The red dashed line on the chart represents the goal of fewer than 2 out-of-stock days per month. Reorder levels below this line meet the goal.
 
 ![Simulation Results](simulation_results.png)
 
