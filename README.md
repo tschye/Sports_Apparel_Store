@@ -43,7 +43,7 @@ This chart shows which products sell the most, helping the store decide which pr
 This chart shows how much revenue the store makes each day, helping identify sales trends.
 
 ![Inventory Simulation](simulation_results.png)
-This chart shows the average days out of stock by reorder level.
+This chart shows the average days out of stock by reorder level. The red line represents the goal if fewer than 2 days out of stock per month.
 
 ## Simulation
 
